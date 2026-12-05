@@ -1,0 +1,144 @@
+[
+  {
+    "slug": "100milionseek",
+    "name": "100milionseek",
+    "type": "Proxy",
+    "url": "https://100milionseek.top",
+    "website": "https://100milionseek.top",
+    "base_url": "https://100milionseek.top/v1",
+    "free_tier": "truly_free",
+    "category": "permanent",
+    "signup_requirement": "no",
+    "verified": true,
+    "rate_limit": "Custom",
+    "daily_limit": "Custom",
+    "credits": null,
+    "credits_duration": null,
+    "openai_compatible": true,
+    "openai_base_url": "https://100milionseek.top/v1",
+    "needs": [],
+    "anonymous_key": null,
+    "key_help_url": "https://100milionseek.top",
+    "models": [
+      {
+        "id": "deepseek-v4.1-flash-free",
+        "name": "deepseek-v4.1-flash-free",
+        "kind": "chat"
+      }
+    ],
+    "added_at": "2026-12-05T08:17:43.493Z"
+  },
+  {
+    "slug": "1",
+    "name": "1",
+    "models": [
+      {
+        "id": "auto",
+        "name": "auto",
+        "kind": "chat"
+      },
+      {
+        "id": "auto:coding",
+        "name": "auto:coding",
+        "kind": "chat"
+      },
+      {
+        "id": "auto:smart",
+        "name": "auto:smart",
+        "kind": "chat"
+      },
+      {
+        "id": "auto:fast",
+        "name": "auto:fast",
+        "kind": "chat"
+      },
+      {
+        "id": "auto:long",
+        "name": "auto:long",
+        "kind": "chat"
+      },
+      {
+        "id": "auto:vision",
+        "name": "auto:vision",
+        "kind": "chat"
+      },
+      {
+        "id": "auto:reasoning",
+        "name": "auto:reasoning",
+        "kind": "chat"
+      },
+      {
+        "id": "auto:spread",
+        "name": "auto:spread",
+        "kind": "chat"
+      },
+      {
+        "id": "auto:fusion",
+        "name": "auto:fusion",
+        "kind": "chat"
+      },
+      {
+        "id": "deepseek-v4.1-flash",
+        "name": "deepseek-v4.1-flash",
+        "kind": "chat"
+      },
+      {
+        "id": "glm-5.3-flash",
+        "name": "glm-5.3-flash",
+        "kind": "chat"
+      },
+      {
+        "id": "kimi-k3.1-pro",
+        "name": "kimi-k3.1-pro",
+        "kind": "chat"
+      }
+    ],
+    "website": "http://127.0.0.1:4000",
+    "key_help_url": "http://127.0.0.1:4000",
+    "added_at": "2026-12-05T08:51:53.386Z",
+    "type": "Custom",
+    "url": "http://127.0.0.1:4000",
+    "base_url": "http://127.0.0.1:4000/v1",
+    "openai_compatible": true,
+    "openai_base_url": "http://127.0.0.1:4000/v1",
+    "free_tier": "truly_free",
+    "category": "custom",
+    "signup_requirement": "no",
+    "verified": false,
+    "rate_limit": null,
+    "daily_limit": null,
+    "credits": null,
+    "credits_duration": null,
+    "needs": [],
+    "anonymous_key": null
+  },
+  {
+    "slug": "formtest-1",
+    "name": "表单测试渠道",
+    "models": [
+      {
+        "id": "demo-model",
+        "name": "demo-model",
+        "kind": "chat"
+      }
+    ],
+    "website": "https://httpbin.org",
+    "key_help_url": "https://httpbin.org",
+    "added_at": "2026-12-05T09:53:26.857Z",
+    "type": "Custom",
+    "url": "https://httpbin.org",
+    "base_url": "https://httpbin.org/v1",
+    "openai_compatible": true,
+    "openai_base_url": "https://httpbin.org/v1",
+    "free_tier": "truly_free",
+    "category": "custom",
+    "signup_requirement": "no",
+    "verified": false,
+    "rate_limit": null,
+    "daily_limit": null,
+    "credits": null,
+    "credits_duration": null,
+    "needs": [],
+    "anonymous_key": null
+  }
+]

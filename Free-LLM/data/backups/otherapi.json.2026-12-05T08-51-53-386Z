@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "100milionseek",
+    "name": "100milionseek",
+    "type": "Proxy",
+    "url": "https://100milionseek.top",
+    "website": "https://100milionseek.top",
+    "base_url": "https://100milionseek.top/v1",
+    "free_tier": "truly_free",
+    "category": "permanent",
+    "signup_requirement": "no",
+    "verified": true,
+    "rate_limit": "Custom",
+    "daily_limit": "Custom",
+    "credits": null,
+    "credits_duration": null,
+    "openai_compatible": true,
+    "openai_base_url": "https://100milionseek.top/v1",
+    "needs": [],
+    "anonymous_key": null,
+    "key_help_url": "https://100milionseek.top",
+    "models": [
+      {
+        "id": "deepseek-v4.1-flash-free",
+        "name": "deepseek-v4.1-flash-free",
+        "kind": "chat"
+      }
+    ],
+    "added_at": "2026-12-05T08:17:43.493Z"
+  }
+]

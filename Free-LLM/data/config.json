@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "host": "127.0.0.1",
+  "port": 4000,
+  "api_key": "fllm-934079d27b621f07db2f946cbe41236bee1185b5",
+  "strategy": "balanced",
+  "sticky_minutes": 30,
+  "max_attempts": 8,
+  "request_timeout_s": 300,
+  "first_token_timeout_s": 200,
+  "strip_think_tags": false,
+  "fallback_to_auto": true,
+  "catalog": {
+    "url": "https://free-llm.com/catalog.json",
+    "refresh_hours": 6
+  },
+  "cache": {
+    "enabled": true,
+    "ttl_seconds": 3600,
+    "max_entries": 500
+  },
+  "ollama": {
+    "enabled": true
+  },
+  "mcp": {
+    "enabled": true
+  },
+  "log_requests": true,
+  "aliases": {
+    "claude-*opus*": "auto:smart",
+    "claude-*sonnet*": "auto:coding",
+    "claude-*haiku*": "auto:fast",
+    "claude-*": "auto:coding",
+    "gpt-*codex*": "auto:coding",
+    "gpt-*mini*": "auto:fast",
+    "gpt-*nano*": "auto:fast",
+    "gpt-*": "auto",
+    "o1*": "auto:smart",
+    "o3*": "auto:smart",
+    "o4*": "auto:smart",
+    "default": "auto",
+    "GEMINI-*": "GEMINI"
+  },
+  "chain": [],
+  "chains": {},
+  "chain_fallback": true,
+  "trim_tool_outputs": {
+    "enabled": true,
+    "max_kb": 24,
+    "head_kb": 8,
+    "tail_kb": 8,
+    "recent_factor": 2,
+    "collapse_repeats": 3,
+    "strip_ansi": true
+  },
+  "proxy": null,
+  "providers": {
+    "nvidia-nim": {
+      "enabled": true,
+      "keys": [
+        {
+          "id": "k_8d144eaa35",
+          "label": "",
+          "value": "enc:v1:kYyzYrSF9iIgzCZX:r3vvEw6dkC28Q16hs5m5GQ==:BOLoNk68H+BSRnC+BlHZotgU/Uae2ptLYNYAkMkTBGwKHebTvQo7CD0ouOCNrNTov8MXAVjd5X5GtJyss/K1S95UpLKbXQ==",
+          "added_at": "2026-12-02T07:41:15.893Z",
+          "host": "integrate.api.nvidia.com"
+        }
+      ],
+      "disabled_models": [
+        "mistralai/mistral-large-4-1t-a52b",
+        "nvidia/nemotron-3-ultra-550b-a55b",
+        "nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "meta/muse-glimmer-30b",
+        "nvidia/riva-translate-4b-instruct-v2",
+        "nvidia/cosmos-reason2-8b",
+        "nvidia/nemotron-3.5-lightning-30b-a3b",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+        "poolside/laguna-xs-2.1",
+        "nvidia/nemotron-3.5-bolt-e4b",
+        "google/gemma-3-12b-it",
+        "google/gemma-4-31b-it",
+        "minimaxai/minimax-m3.1-flash",
+        "stepfun-ai/step-5-preview"
+      ]
+    },
+    "kilo-gateway": {
+      "enabled": true,
+      "keys": [],
+      "disabled_models": [
+        "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "nvidia/nemotron-3.5-super-vl:free",
+        "liquid/lfm-3-1.7b:free",
+        "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+        "recursive/flint-v1.0:free",
+        "particle-ai/particle-1:free",
+        "nvidia/nemotron-3.5-lightning:free",
+        "kilo-auto/free",
+        "baidu/ernie-5.5-flash-preview:free",
+        "reflection/beam-free",
+        "stealth/glyph-cluster"
+      ]
+    },
+    "100milionseek": {
+      "enabled": true,
+      "keys": [
+        {
+          "id": "k_f9075b4ab3",
+          "label": "",
+          "value": "enc:v1:BE5ipEhBIf7O64cR:NO+NBZZsVKN01RJPS7VaeA==:ecjH+ekdHTLPkQjDYT6cZlrbSUZn6jf8f8CEtPpx75i4B075wAiUi6pNexuuIJo=",
+          "added_at": "2026-12-02T09:07:07.767Z",
+          "host": "100milionseek.top"
+        }
+      ],
+      "disabled_models": []
+    }
+  }
+}
